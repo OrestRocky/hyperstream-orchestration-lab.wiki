@@ -22,7 +22,6 @@ Every pipeline has measurable *latency, reliability, accuracy, and human feedbac
 | Cost Control  | Cost / hour         | ≤ $0.05/test stream |
 | Safety        | Drift / Confidence | continuous drift detection |
 
-
 ## Metrics Pipeline
 
 ```mermaid
@@ -33,7 +32,6 @@ flowchart LR
     D --> A[Alerts<br/>Slack / Email]
     A --> H[Human Review]
     H --> R[Retraining]
-
 
 Alert Budget Philosophy
 Alert fatigue is a failure of design.
