@@ -23,7 +23,7 @@ Every pipeline has measurable *latency, reliability, accuracy, and human feedbac
 | Safety        | Drift / Confidence | continuous drift detection |
 
 
-## Metrics Pipeline
+## ⚙️ Metrics Pipeline
 
 ```mermaid
 flowchart LR
