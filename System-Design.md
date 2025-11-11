@@ -27,23 +27,4 @@ sequenceDiagram
     HIL-->>Router: override / feedback
     Router->>Retraining: store feedback for next cycle
 
-    ----
-
-| Component           | Purpose                                                                     |
-| ------------------- | --------------------------------------------------------------------------- |
-| **Ingest**          | Collects and timestamps sensor data.                                        |
-| **Processing**      | Normalizes signals, extracts features, handles sync latency.                |
-| **Feature Store**   | Shared layer for real-time feature serving and offline training.            |
-| **Model Mesh**      | Hosts multiple models (rules, anomaly, degradation).                        |
-| **Router**          | Directs requests based on confidence or rollout mode (A/B, canary, shadow). |
-| **HIL Console**     | Human interface for review, override, and context annotation.               |
-| **Retraining Loop** | Periodically rebuilds models using human feedback.                          |
-
-Design Principles
-Safety through Observability — every decision path is measured and audited.
-Human Accountability — analysts can veto model outputs and feed corrections back.
-Composable Modules — layers can be swapped without affecting the pipeline.
-Adaptive Cost Control — workload sampling adjusts compute use in real time.
-“Architecture is the discipline of making complexity predictable.”
-— HyperStream Playbook
 
