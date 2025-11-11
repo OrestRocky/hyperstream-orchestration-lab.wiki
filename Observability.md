@@ -3,6 +3,9 @@
 The **HyperStream Orchestration Lab** treats observability not as an add-on, but as a **first-class design principle**.  
 Every pipeline has measurable *latency, reliability, accuracy, and human feedback rates.*
 
+“Observability is not about knowing everything — it’s about knowing what matters when it matters.”
+— HyperStream Playbook
+
 ---
 
 ## 📊 Core Metric Frameworks
