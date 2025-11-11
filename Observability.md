@@ -23,16 +23,17 @@ Every pipeline has measurable *latency, reliability, accuracy, and human feedbac
 | Safety        | Drift / Confidence | continuous drift detection |
 
 
-## ⚙️ Metrics Pipeline
+## Metrics Pipeline
 
 ```mermaid
 flowchart LR
-  I[Ingest Metrics] --> C[Collector]
-  C --> S[(Storage<br/>Prometheus / MinIO)]
-  S --> D[Dashboard<br/>Grafana / Streamlit]
-  D --> A[Alerts<br/>Slack / Email]
-  A --> H[Human Review]
-  H -->|Feedback| R[Retraining]
+    I[Ingest Metrics] --> C[Collector]
+    C --> S[(Storage<br/>Prometheus / MinIO)]
+    S --> D[Dashboard<br/>Grafana / Streamlit]
+    D --> A[Alerts<br/>Slack / Email]
+    A --> H[Human Review]
+    H --> R[Retraining]
+
 
 Alert Budget Philosophy
 Alert fatigue is a failure of design.
