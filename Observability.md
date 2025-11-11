@@ -38,15 +38,3 @@ flowchart LR
     D --> A[Alerts<br/>Slack / Email]
     A --> H[Human Review]
     H --> R[Retraining]
-
----
-
-** Alert Budget Philosophy ** 
-
-Alert fatigue is a failure of design.
-Each pipeline maintains a budget for acceptable noise levels.
-Alerts should be actionable, prioritized, and auditable.
-Human reviewers’ corrections flow back into retraining sets, closing the feedback loop.
-
-“Observability is not about knowing everything — it’s about knowing what matters when it matters.”
-— HyperStream Playbook
